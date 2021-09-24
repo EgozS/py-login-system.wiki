@@ -1,1 +1,1 @@
-Welcome to the py-login-system wiki!
+Welcome! this is a python basic login / registration system, it helps you creating and managing usernames and passwords on a local database, very easy to use and very simple to understand! for a setup tutorial go to the next page
